@@ -1,8 +1,11 @@
 {
+  "homepage": "https://Adlene1.github.io/boldo.app",
   "name": "boldo.app",
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predeploy": "next build",
+    "deploy": "gh-pages -d dist",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
